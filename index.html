@@ -31,92 +31,6 @@
             padding-top: 80px;
         }
         
-        /* ---------- Bandeau annonce Grand Tournoi ---------- */
-        .tournoi-banner {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            gap: 0.4rem 1.2rem;
-            background-color: var(--accent-color);
-            color: #fff;
-            text-decoration: none;
-            text-align: center;
-            padding: 0.9rem 2rem;
-            position: relative;
-            z-index: 1002;
-            transition: background-color 0.25s;
-        }
-        .tournoi-banner:hover { background-color: #c8452e; }
-        .tournoi-banner strong { font-size: 1.05rem; }
-        .tournoi-banner span { font-size: 0.95rem; opacity: 0.92; }
-        .tournoi-banner em {
-            font-style: normal;
-            background: rgba(255,255,255,0.18);
-            border: 1px solid rgba(255,255,255,0.45);
-            padding: 0.25rem 0.9rem;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: bold;
-            white-space: nowrap;
-        }
-        .nav-tournoi { color: var(--accent-color) !important; font-weight: bold; }
-
-        /* ---------- Section Grand Tournoi (accueil) ---------- */
-        .tournoi-section {
-            background: linear-gradient(rgba(14,59,85,0.86), rgba(14,59,85,0.9)),
-                        url('images/laserbay-action-terrain.png') center/cover no-repeat;
-            color: #fff;
-            padding: 3.5rem 2rem;
-        }
-        .tournoi-inner {
-            max-width: 1000px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.4fr 1fr;
-            gap: 2.5rem;
-            align-items: center;
-        }
-        .tournoi-date {
-            display: inline-block;
-            background-color: var(--accent-color);
-            padding: 0.4rem 1.2rem;
-            border-radius: 50px;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            font-size: 0.88rem;
-            margin-bottom: 1rem;
-        }
-        .tournoi-inner h2 { font-size: 2.1rem; line-height: 1.25; margin-bottom: 0.9rem; }
-        .tournoi-inner > div > p { opacity: 0.95; margin-bottom: 1.5rem; }
-        .tournoi-points { list-style: none; padding: 0; margin: 0 0 1.8rem; }
-        .tournoi-points li { padding: 0.35rem 0; }
-        .tournoi-points li::before { content: "✓"; color: #ffe082; font-weight: bold; margin-right: 0.6rem; }
-        .tournoi-encart {
-            background: rgba(255,255,255,0.12);
-            border: 1px solid rgba(255,255,255,0.28);
-            border-radius: 12px;
-            padding: 1.8rem 1.5rem;
-            text-align: center;
-        }
-        .tournoi-encart .tarif {
-            font-size: 3.2rem;
-            font-weight: bold;
-            color: #ffe082;
-            line-height: 1;
-        }
-        .tournoi-encart .tarif-sub { font-size: 0.95rem; opacity: 0.9; margin-bottom: 1.2rem; }
-        .tournoi-encart .detail { font-size: 0.92rem; opacity: 0.88; margin-top: 1rem; }
-
-        @media (max-width: 768px) {
-            .tournoi-inner { grid-template-columns: 1fr; gap: 1.8rem; }
-            .tournoi-inner h2 { font-size: 1.6rem; }
-            .tournoi-banner { padding: 0.8rem 1rem; }
-            .tournoi-banner strong { font-size: 0.95rem; }
-            .tournoi-banner span { font-size: 0.85rem; }
-        }
-
         /* Bandeau inauguration */
         .inauguration-banner {
             background-color: var(--accent-color);
@@ -1114,13 +1028,6 @@
         🎯 Jusqu'au 1er juillet : <span style="color:#ffe082;">Formule Découverte 10€ la session</span> au lieu de 15€ !
     </div> -->
 
-    <!-- Bandeau annonce du Grand Tournoi (à retirer après le 14 août) -->
-    <a href="tournoi.html" class="tournoi-banner">
-        🏆 <strong>Vendredi 14 août : le Grand Tournoi LaserBay</strong>
-        <span>Par équipes de 5 · 12&nbsp;€ par joueur · places limitées</span>
-        <em>Je découvre &rsaquo;</em>
-    </a>
-
     <header>
         <div class="header-container">
             <img src="images/logolaserbay.png" alt="LaserBay Logo" class="logo">
@@ -1130,7 +1037,7 @@
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="experience.html">Notre Expérience</a></li>
                     <li><a href="formules.html">Formules & Tarifs</a></li>
-                    <li><a href="tournoi.html" class="nav-tournoi">Tournoi 14 août</a></li>
+
                     <li><a href="evenements.html">Événements</a></li>
                     <li><a href="reservation.html" class="active">Réservation</a></li>
                     <li><a href="contact.html">Contact</a></li>
@@ -1151,33 +1058,6 @@
                 <span>🌿 Terrain extérieur immersif</span>
                 <span>🎯 Dès 7 ans</span>
                 <span>🎉 Familles, groupes, anniversaires</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Grand Tournoi du 14 août (section à retirer après l'événement) ===== -->
-    <section class="tournoi-section">
-        <div class="tournoi-inner">
-            <div>
-                <span class="tournoi-date">🏆 Vendredi 14 août · 13h30 - 18h</span>
-                <h2>Le Grand Tournoi LaserBay</h2>
-                <p>
-                    Une après-midi entière de LaserTag par équipes de 5, en famille ou entre amis.
-                    Huit équipes s'affrontent sur notre terrain extérieur jusqu'à la grande finale.
-                </p>
-                <ul class="tournoi-points">
-                    <li>3 matchs minimum garantis pour chaque équipe</li>
-                    <li>Équipes composées sur place, tous niveaux mélangés</li>
-                    <li>Goûter offert et coupe pour les vainqueurs</li>
-                    <li>Ouvert dès 8 ans, seul ou en équipe constituée</li>
-                </ul>
-                <a href="tournoi.html" class="btn">Découvrir le tournoi</a>
-            </div>
-            <div class="tournoi-encart">
-                <div class="tarif">12 €</div>
-                <div class="tarif-sub">par joueur, après-midi complet</div>
-                <a href="tel:0244849996" class="btn btn-outline" style="display:inline-block;">02 44 84 99 96</a>
-                <p class="detail">Places limitées à 40 joueurs.<br>Inscription par téléphone.</p>
             </div>
         </div>
     </section>
@@ -1516,7 +1396,7 @@
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="experience.html">Notre Expérience</a></li>
                     <li><a href="formules.html">Formules & Tarifs</a></li>
-                    <li><a href="tournoi.html">Tournoi 14 août</a></li>
+
                     <li><a href="evenements.html">Événements</a></li>
                     <li><a href="reservation.html">Réservation</a></li>
                     <li><a href="contact.html">Contact</a></li>
