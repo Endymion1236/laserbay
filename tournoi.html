@@ -32,6 +32,9 @@
         }
         .tournoi-archive h1 { font-size: clamp(1.7rem, 5vw, 2.8rem); margin: 0 0 1rem; }
         .tournoi-archive p { margin: 0 auto 1.5rem; max-width: 40rem; }
+        .tournoi-archive .btn { background-color: #a43d28; color: #fff; }
+        .tournoi-archive .btn:hover { background-color: #803021; }
+        .tournoi-archive .btn:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
     </style>
 </head>
 <body>
@@ -39,7 +42,7 @@
     <header>
         <div class="header-container">
             <img src="images/logolaserbay.png" alt="LaserBay Logo" class="logo">
-            <button class="mobile-menu-btn">☰</button>
+            <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu mobile" aria-controls="main-nav" aria-expanded="false">☰</button>
             <nav id="main-nav">
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
